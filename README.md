@@ -1,6 +1,7 @@
 # M32 Development Board
 
 M32 is an open-source modular embedded-systems platform based on the **STM32F446RET6** microcontroller. It was designed and developed as part of the **UM-Embed** research project at the **University of Michigan-Dearborn**.
+This project was sponsored by SURE 2026.
 
 The platform consists of three custom printed circuit boards:
 
@@ -105,7 +106,7 @@ The M32 development board supports:
 
 ## Applications
 
-The M32 platform can be used for:
+The M32 platform can be used for anything microcontroller-related, such as:
 
 - Embedded-systems education
 - Robotics projects
@@ -125,17 +126,22 @@ Review the schematic, PCB layout, component ratings, and manufacturing files bef
 
 ## Disclaimer
 
-This project was independently developed for educational and research purposes as part of the UM-Embed project. It is not an official product of the University of Michigan.
+This project was independently developed for educational and research purposes as part of the UM-Embed project. It is not an official product of the University of Michigan-Dearborn.
 
 The hardware is provided without any warranty. Users are responsible for reviewing the design and following appropriate electrical and laboratory safety procedures.
 
 ## License
 
-No license has currently been assigned to this repository. All rights are reserved unless a license is added in the future.
+No license has currently been assigned to this repository. Feel free to use it, but keep the credit to the authors.
 
-## Author
+## Authors
 
 **Resul Ilmammedov**  
 Electrical Engineering  
 University of Michigan-Dearborn  
 Resul Robotics
+
+**Guilherme Vieira Hollweg, Ph.D.
+Assistant Professor, ECE Dept
+University of Michigan-Dearborn
+
