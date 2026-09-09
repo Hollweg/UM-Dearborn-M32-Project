@@ -141,7 +141,6 @@ Electrical Engineering
 University of Michigan-Dearborn  
 Resul Robotics
 
-**Guilherme Vieira Hollweg, Ph.D.**
-Assistant Professor, ECE Dept
-University of Michigan-Dearborn
-
+**Guilherme Vieira Hollweg, Ph.D.**  
+Assistant Professor, ECE Dept  
+University of Michigan-Dearborn  
