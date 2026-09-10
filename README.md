@@ -9,6 +9,8 @@ The platform consists of three custom printed circuit boards:
 - **M32 Sensor Shield** — Sensors, display, wireless communication, and user-interface features
 - **M32 Motor Shield** — Dual DC-motor control and battery-voltage monitoring
 
+![M32 project](Images/3.jpeg)
+
 ## Project Overview
 
 The goal of the M32 platform is to provide an accessible and modular embedded-systems platform for education, robotics, prototyping, and research.
