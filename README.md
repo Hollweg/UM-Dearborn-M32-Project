@@ -134,7 +134,7 @@ The hardware is provided without any warranty. Users are responsible for reviewi
 
 ## License
 
-No license has currently been assigned to this repository. Feel free to use it, but keep the credit to the authors.
+Creative Commons License. Feel free to use it, but keep the credit to the authors.
 
 ## Authors
 
