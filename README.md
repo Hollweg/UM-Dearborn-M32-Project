@@ -13,9 +13,9 @@ The platform consists of three custom printed circuit boards:
 
 ## Project Overview
 
-The goal of the M32 platform is to provide an accessible and modular embedded-systems platform for education, robotics, prototyping, and research.
+The goal of the M32 platform is to provide an accessible and modular embedded-systems platform for education, research, robotics and prototyping.
 
-The development board can operate independently or connect to the sensor and motor shields to create complete embedded and robotic systems.
+The development board can operate independently or connect to the sensor and motor shields to create complete embedded systems for basically any application.
 
 ## M32 Development Board Features
 
@@ -110,21 +110,24 @@ The M32 development board supports:
 
 The M32 platform can be used for anything microcontroller-related, such as:
 
-- Embedded-systems education
-- Robotics projects
-- Line-following robots
-- Sumo robots
-- Sensor-data acquisition
-- Wireless monitoring and control
-- DC-motor control
-- Microcontroller programming exercises
-- Research prototypes
+- Embedded-systems;
+- Control Systems;
+- Robotics Projects, such as line-following or Sumo;
+- Sensor-data acquisition;
+- Wireless monitoring and control;
+- Motor Drives;
+- Microcontroller programming exercises;
+- Research prototypes and Teaching;
 
 ## Project Status
 
-The M32 development board, sensor shield, and motor shield are functional prototypes. The platform is under active development, so the hardware files and documentation may be updated.
+The M32 development board, sensor shield, and motor shield are functional prototypes. The platform is under active development, so the hardware files and documentation may be updated from time to time.
 
 Review the schematic, PCB layout, component ratings, and manufacturing files before fabricating or using the boards.
+
+## Full Video from the begining to the end of SURE 2026
+
+https://www.youtube.com/watch?v=gfOOoe_BwiQ
 
 ## Disclaimer
 
@@ -146,3 +149,4 @@ Resul Robotics
 **Guilherme Vieira Hollweg, Ph.D.**  
 Assistant Professor, ECE Dept  
 University of Michigan-Dearborn  
+https://sites.google.com/view/hollweg/
